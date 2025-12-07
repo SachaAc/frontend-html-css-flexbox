@@ -1,0 +1,63 @@
+.navigation {
+    display: flex;
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-basis: 100%;
+}
+
+.assignmenta {
+    justify-content: space-between;
+}
+
+.assignmentb {
+    justify-content: flex-end;
+}
+
+.assignmentc {
+    justify-content: flex-end;
+}
+
+.assignmentd {
+    justify-content: flex-start;
+}
+
+.assignmente {
+    justify-content: center;
+}
+
+.buttons-one {
+    justify-content: flex-end;
+    flex-shrink: 2;
+}
+
+.buttons-two {
+    justify-content: flex-end;
+    flex-shrink: 2;
+}
+
+p {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-basis: 200px;
+}
+
+.wrapper {
+    flex-basis: 300px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-basis: 300px;
+}
+
+img {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}

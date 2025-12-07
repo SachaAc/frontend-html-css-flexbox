@@ -1,0 +1,166 @@
+/*General*/
+
+html,
+body {
+    height: 100%;
+}
+
+main {
+    background-color: white;
+
+}
+
+footer {
+    background-color: #383838;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-content: center;
+    color: white;
+}
+
+/*Text style*/
+
+h1, h2 {
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 12px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: bold
+}
+
+p {
+    font-size: 14px;
+}
+
+.active {
+    background-color: lightgrey;
+}
+
+/*Inner and outer box */
+
+.outer-box {
+    display: flex;
+    flex-direction: row;
+    min-height: 100vh;
+}
+
+.inner-box {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: flex-start;
+    padding: 20px;
+    gap: 20px;
+}
+
+/*Header*/
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    padding: 0 100px;
+}
+
+.header-image {
+    background-image: url('/assets/placeholder-image.svg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+}
+
+/*Navigation*/
+
+nav {
+    display: flex;
+    flex-direction: column;
+    background-color: #E8E8E8;
+    flex-basis: 30%;
+    min-width: 250px;
+}
+
+.nav-img {
+    width: 15px;
+}
+
+.nav-img-link {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.button-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-top: auto;
+    gap: 10px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-content: center;
+}
+
+.nav-text {
+    padding-left: 10px;
+}
+
+.button-one {
+    background-color: white;
+}
+
+.button-two {
+    background-color: #383838;
+    color: white;
+}
+
+.signup-button {
+    background-color: #383838;
+    color: white;
+}
+
+/*Product cards*/
+
+.product-card {
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    flex: 1 1;
+    gap: 10px;
+}
+
+.small-image {
+    width: 15px;
+    margin-left: auto;
+}
+
+.image-wrapper {
+    display: flex;
+    flex-direction: row;
+    padding: 0 5px 0 2px;
+}
+
+.right-wrapper {
+    flex-basis: 70%;
+    overflow: scroll;
+}
